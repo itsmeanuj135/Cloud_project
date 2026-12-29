@@ -9,10 +9,9 @@ app.use(express.json());
 
 app.get("/health", (req, res) => {
   res.json({
-    status: "ok",
+     roll_no: "2500320100245",
     problem: 2,
-    service: "CloudWise",
-    commit: process.env.GIT_COMMIT || "local"
+    commit: "69c22d9",
   });
 });
 
